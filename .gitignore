@@ -1,0 +1,12 @@
+# build output
+*.exe
+*.test
+*.out
+
+# local settings and secrets
+.env
+.env.*
+
+# editors
+.idea/
+.vscode/
